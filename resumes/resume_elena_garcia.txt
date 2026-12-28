@@ -1,0 +1,18 @@
+Elena Garcia
+Cloud Engineer
+
+SUMMARY
+Cloud Engineer with 9 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 9 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Cloud Engineer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+AWS, Docker, Kubernetes, Python, Terraform
+
+PROJECTS
+Led a project applying AWS, Docker, Kubernetes to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+MSc Information Systems

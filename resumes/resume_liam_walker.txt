@@ -1,0 +1,18 @@
+Liam Walker
+NLP Data Scientist
+
+SUMMARY
+NLP Data Scientist with 4 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 4 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: NLP Data Scientist | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+Python, NLP, Machine Learning, Pandas, PyTorch
+
+PROJECTS
+Led a project applying Python, NLP, Machine Learning to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+MSc Data Science

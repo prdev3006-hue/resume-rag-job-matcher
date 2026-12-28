@@ -1,0 +1,18 @@
+Leo Chen
+C++ Systems Engineer
+
+SUMMARY
+C++ Systems Engineer with 8 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 8 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: C++ Systems Engineer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+C++, Python, Linux, Docker, SQL
+
+PROJECTS
+Led a project applying C++, Python, Linux to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+MEng Computer Engineering

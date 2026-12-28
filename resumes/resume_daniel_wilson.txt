@@ -1,0 +1,18 @@
+Daniel Wilson
+Mobile Developer
+
+SUMMARY
+Mobile Developer with 4 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 4 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Mobile Developer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+Java, Kotlin, JavaScript, SQL, Agile
+
+PROJECTS
+Led a project applying Java, Kotlin, JavaScript to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BEng Software Engineering

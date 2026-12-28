@@ -1,0 +1,18 @@
+Noah Williams
+Junior React Developer
+
+SUMMARY
+Junior React Developer with 2 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 2 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Junior React Developer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+React, JavaScript, CSS, TypeScript
+
+PROJECTS
+Led a project applying React, JavaScript, CSS to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BSc Information Technology

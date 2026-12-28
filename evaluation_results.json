@@ -1,0 +1,83 @@
+{
+  "k": 10,
+  "job_count": 5,
+  "hit_rate_at_k": 1.0,
+  "mean_recall_at_k": 0.933,
+  "mean_reciprocal_rank": 1.0,
+  "mean_latency_ms": 1391.11,
+  "per_job": {
+    "python_ml_engineer": {
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 1901.95,
+      "retrieved": [
+        "John Doe",
+        "Mateo Ruiz",
+        "Maya Patel",
+        "Priya Shah",
+        "Sophia Lee"
+      ]
+    },
+    "react_frontend": {
+      "hit_at_k": true,
+      "recall_at_k": 0.667,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 1507.31,
+      "retrieved": [
+        "Jane Smith",
+        "Kabir Das"
+      ]
+    },
+    "cloud_devops": {
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 1072.25,
+      "retrieved": [
+        "Arjun Sharma",
+        "Lucas Martin",
+        "Ava Singh",
+        "Elena Garcia",
+        "Mateo Ruiz",
+        "Isha Gupta"
+      ]
+    },
+    "data_analyst": {
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 1165.13,
+      "retrieved": [
+        "Sofia Lopez",
+        "Marcus Johnson",
+        "Zara Khan",
+        "Nina Roy",
+        "John Doe",
+        "Amara Okafor",
+        "Isabella Garcia",
+        "Omar Hassan",
+        "Sophia Lee",
+        "Mia Taylor"
+      ]
+    },
+    "python_api": {
+      "hit_at_k": true,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "latency_ms": 1308.91,
+      "retrieved": [
+        "Aarav Patel",
+        "Nina Roy",
+        "Omar Hassan",
+        "Leo Chen",
+        "Isabella Garcia",
+        "Amara Okafor",
+        "Zara Khan",
+        "Marcus Johnson",
+        "Sofia Lopez",
+        "John Doe"
+      ]
+    }
+  }
+}

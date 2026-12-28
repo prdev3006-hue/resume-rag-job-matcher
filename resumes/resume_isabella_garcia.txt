@@ -1,0 +1,18 @@
+Isabella Garcia
+QA Automation Engineer
+
+SUMMARY
+QA Automation Engineer with 6 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 6 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: QA Automation Engineer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+Python, Java, SQL, Docker, Agile
+
+PROJECTS
+Led a project applying Python, Java, SQL to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BSc Computer Science

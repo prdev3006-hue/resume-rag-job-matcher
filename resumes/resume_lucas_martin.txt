@@ -1,0 +1,18 @@
+Lucas Martin
+DevOps Engineer
+
+SUMMARY
+DevOps Engineer with 8 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 8 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: DevOps Engineer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+AWS, Kubernetes, Docker, Python, Linux
+
+PROJECTS
+Led a project applying AWS, Kubernetes, Docker to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BSc Computer Science

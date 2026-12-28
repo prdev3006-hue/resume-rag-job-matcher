@@ -1,0 +1,18 @@
+Alex Chen
+Full Stack Developer
+
+SUMMARY
+Full Stack Developer with 6 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 6 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Full Stack Developer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+React, Node.js, JavaScript, PostgreSQL, Docker, AWS
+
+PROJECTS
+Led a project applying React, Node.js, JavaScript to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BEng Computer Science

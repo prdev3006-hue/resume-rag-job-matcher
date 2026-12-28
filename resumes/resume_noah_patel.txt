@@ -1,0 +1,18 @@
+Noah Patel
+React Intern
+
+SUMMARY
+React Intern with 1 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 1 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: React Intern | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+React, JavaScript, CSS
+
+PROJECTS
+Led a project applying React, JavaScript, CSS to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BSc Computer Science

@@ -1,0 +1,18 @@
+Marcus Johnson
+Data Analyst
+
+SUMMARY
+Data Analyst with 4 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 4 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Data Analyst | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+SQL, Python, Tableau, Power BI, Excel
+
+PROJECTS
+Led a project applying SQL, Python, Tableau to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BSc Statistics

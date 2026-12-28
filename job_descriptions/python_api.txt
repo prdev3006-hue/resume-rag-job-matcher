@@ -1,0 +1,1 @@
+Must have Python and SQL with at least 3 years of experience building backend APIs using FastAPI or Django. Docker is useful.

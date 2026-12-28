@@ -1,0 +1,18 @@
+Arjun Sharma
+Platform Engineer
+
+SUMMARY
+Platform Engineer with 7 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 7 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Platform Engineer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+Kubernetes, Docker, AWS, Python, Terraform
+
+PROJECTS
+Led a project applying Kubernetes, Docker, AWS to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+MSc Cloud Computing

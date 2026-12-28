@@ -1,0 +1,18 @@
+Ethan Brown
+Java Developer
+
+SUMMARY
+Java Developer with 7 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 7 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Java Developer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+Java, SQL, Spring, Docker, AWS
+
+PROJECTS
+Led a project applying Java, SQL, Spring to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BSc Software Engineering

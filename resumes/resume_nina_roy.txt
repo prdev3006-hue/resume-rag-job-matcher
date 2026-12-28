@@ -1,0 +1,18 @@
+Nina Roy
+Data Engineer
+
+SUMMARY
+Data Engineer with 6 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 6 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Data Engineer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+Python, SQL, Spark, AWS, Docker
+
+PROJECTS
+Led a project applying Python, SQL, Spark to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+MSc Data Engineering

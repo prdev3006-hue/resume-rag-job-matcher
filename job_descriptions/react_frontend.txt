@@ -1,0 +1,1 @@
+Must have React and TypeScript with at least 4 years experience. Build accessible JavaScript interfaces; Figma collaboration is preferred.

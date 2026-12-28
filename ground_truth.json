@@ -1,0 +1,46 @@
+{
+  "python_ml_engineer": {
+    "description": "Required: Python and Machine Learning, 5+ years experience. Build and deploy ML models using PyTorch or TensorFlow. AWS experience preferred.",
+    "relevant": [
+      "John Doe",
+      "Priya Shah",
+      "Sophia Lee",
+      "Maya Patel",
+      "Mateo Ruiz"
+    ]
+  },
+  "react_frontend": {
+    "description": "Must have React and TypeScript with at least 4 years experience. Build accessible JavaScript interfaces; Figma collaboration is preferred.",
+    "relevant": [
+      "Jane Smith",
+      "Kabir Das",
+      "Alex Chen"
+    ]
+  },
+  "cloud_devops": {
+    "description": "Required AWS, Docker, Kubernetes and 5+ years experience. Automate cloud infrastructure using Python and Terraform.",
+    "relevant": [
+      "Elena Garcia",
+      "Lucas Martin",
+      "Arjun Sharma",
+      "Ava Singh"
+    ]
+  },
+  "data_analyst": {
+    "description": "SQL required and 4+ years experience. Use Tableau, Power BI or Excel to communicate business insights. Python is a plus.",
+    "relevant": [
+      "Marcus Johnson",
+      "Mia Taylor",
+      "Sofia Lopez"
+    ]
+  },
+  "python_api": {
+    "description": "Must have Python and SQL with at least 3 years of experience building backend APIs using FastAPI or Django. Docker is useful.",
+    "relevant": [
+      "Aarav Patel",
+      "Omar Hassan",
+      "Amara Okafor",
+      "John Doe"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+Ava Singh
+Cloud Architect
+
+SUMMARY
+Cloud Architect with 11 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 11 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Cloud Architect | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+AWS, Kubernetes, Docker, Python, Terraform
+
+PROJECTS
+Led a project applying AWS, Kubernetes, Docker to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+MSc Computer Science

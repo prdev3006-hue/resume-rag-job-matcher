@@ -1,0 +1,1 @@
+Required AWS, Docker, Kubernetes and 5+ years experience. Automate cloud infrastructure using Python and Terraform.

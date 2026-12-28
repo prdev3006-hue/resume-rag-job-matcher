@@ -1,0 +1,18 @@
+Mateo Ruiz
+ML Ops Engineer
+
+SUMMARY
+ML Ops Engineer with 5 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 5 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: ML Ops Engineer | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+Python, Machine Learning, Kubernetes, Docker, AWS
+
+PROJECTS
+Led a project applying Python, Machine Learning, Kubernetes to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+MSc Computer Science

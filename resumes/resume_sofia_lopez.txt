@@ -1,0 +1,18 @@
+Sofia Lopez
+Power BI Analyst
+
+SUMMARY
+Power BI Analyst with 6 years of professional experience delivering reliable products and collaborating across engineering and business teams.
+
+EXPERIENCE
+Experience: 6 years. Built production systems, improved delivery quality, and partnered with stakeholders to ship measurable outcomes.
+Recent role: Power BI Analyst | Designed, implemented, tested, and maintained projects used by internal and external customers.
+
+SKILLS
+SQL, Power BI, Excel, Communication, Python
+
+PROJECTS
+Led a project applying SQL, Power BI, Excel to solve a practical organization problem. Documented design decisions and measured outcomes.
+
+EDUCATION
+BSc Business Analytics
